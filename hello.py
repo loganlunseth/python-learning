@@ -1,1 +1,3 @@
-git --version
+print("Hello, World!")
+
+
