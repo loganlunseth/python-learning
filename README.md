@@ -25,9 +25,9 @@ I'm a high school student learning Python from the ground up while building real
 ## ✅ Phase 1: Python Fundamentals
 
 ### Basics
-- [x] Hello World
-- [x] Variables
-- [ ] User Input
+- [X] Hello World
+- [X] Variables
+- [X] User Input
 - [ ] Data Types
 - [ ] Strings
 - [ ] Math

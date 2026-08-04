@@ -1,0 +1,13 @@
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+fav_color = input("Enter your favorite color: ")
+fav_food = input("Enter your favorite food: ")
+fav_hobby = input("Enter your favorite hobby: ")
+
+print("==== PROFILE ====")
+print()
+print("Name:", name)
+print("Age:", age)
+print("Favorite Color:", fav_color)
+print("Favorite Food:", fav_food)
+print("Favorite Hobby:", fav_hobby)
